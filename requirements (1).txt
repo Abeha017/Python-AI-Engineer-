@@ -1,0 +1,9 @@
+streamlit
+groq
+pypdf
+faiss-cpu
+fastembed
+numpy<2
+pypdfium2
+pytesseract
+Pillow
